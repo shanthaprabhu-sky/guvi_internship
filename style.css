@@ -1,0 +1,89 @@
+/* style.css - extra custom styles for Bootstrap forms */
+
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 18px rgba(0,0,0,0.07);
+    padding: 60px 50px 50px 50px;
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+    margin: 20px;
+}
+
+h2 {
+    font-weight: 700;
+    color: #23416e;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #23416e;
+    margin-bottom: 8px;
+}
+
+.form-control {
+    font-size: 15px;
+    border: 1px solid #c4c8cc;
+    border-radius: 6px;
+    transition: border 0.2s;
+}
+
+.form-control:focus {
+    border-color: #3f7afc;
+    box-shadow: 0 1px 7px rgba(63,122,252,0.12);
+}
+
+.btn-primary,
+.btn-success,
+.btn-warning,
+.btn-danger {
+    border-radius: 6px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    padding: 10px 0;
+}
+
+#regMsg, #loginMsg, #profileMsg {
+    margin-top: 20px;
+    font-size: 15px;
+    text-align: center;
+}
+
+input[type="text"]:disabled,
+input[type="email"]:disabled,
+input[type="date"]:disabled,
+input[type="tel"]:disabled,
+input[type="number"]:disabled {
+    background: #f4f8fb;
+}
+
+a {
+    color: #2251bb;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 500px) {
+    .container {
+        padding: 14px 7px;
+        max-width: 97vw;
+    }
+    h2 {
+        font-size: 26px;
+    }
+}

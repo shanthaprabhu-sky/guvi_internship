@@ -1,0 +1,27 @@
+<!-- /login.html -->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container mt-5">
+  <h2>Login</h2>
+  <form id="loginForm">
+    <div class="mb-5">
+      <label for="username" class="form-label">Username</label>
+      <input type="text" class="form-control" name="username" id="username" placeholder="Enter username" required>
+    </div>
+    <div class="mb-5">
+      <label for="password" class="form-label">Password</label>
+      <input type="password" class="form-control" name="password" id="password" placeholder="Enter password" required>
+    </div>
+    <button type="submit" class="btn btn-success">Log In</button>
+  </form>
+  <div id="loginMsg"></div>
+</div>
+<script src="js/jquery.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

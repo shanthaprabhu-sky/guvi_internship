@@ -1,0 +1,44 @@
+<!-- /index.html -->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container mt-5">
+  <h2>Register</h2>
+  <form id="registerForm">
+    <div class="mb-5">
+      <label for="username" class="form-label">Username</label>
+      <input type="text" class="form-control" name="username" id="username" placeholder="Enter username" required>
+    </div>
+    <div class="mb-5">
+      <label for="phone" class="form-label">Phone Number</label>
+      <input type="text" class="form-control" name="phone" id="phone" placeholder="Enter phone number" required>
+    </div>
+    <div class="mb-5">
+      <label for="dob" class="form-label">Date of Birth</label>
+      <input type="date" class="form-control" name="dob" id="dob" required>
+    </div>
+    <div class="mb-5">
+      <label for="email" class="form-label">Email</label>
+      <input type="email" class="form-control" name="email" id="email" placeholder="Enter email" required>
+    </div>
+    <div class="mb-5">
+      <label for="password" class="form-label">Password</label>
+      <input type="password" class="form-control" name="password" id="password" placeholder="Enter password" required>
+    </div>
+    <div class="mb-5">
+      <label for="location" class="form-label">Location</label>
+      <input type="text" class="form-control" name="location" id="location" placeholder="Enter location" required>
+    </div>
+    <button type="submit" class="btn btn-primary">Sign Up</button>
+  </form>
+  <div id="regMsg"></div>
+  <a href="login.html">Already registered? Login here.</a>
+</div>
+<script src="js/jquery.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
